@@ -88,7 +88,7 @@ More real-world simulations added regularly.
 
 <div align="center">
 
-📩 Email: nikitapoojary@gmail.com  
+📩 Email: nikitapoojrxy@gmail.com  
 🔴 Open to Junior GRC | Risk | Compliance Roles
 
 </div>
