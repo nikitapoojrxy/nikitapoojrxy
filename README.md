@@ -38,9 +38,6 @@ Risk = Threat × Vulnerability × Impact
 ## 🚀 Certifications Roadmap
 
 ```
-+ CompTIA ITF+
-+ CompTIA A+
-+ CompTIA Network+
 + CompTIA Security+
 ```
 
